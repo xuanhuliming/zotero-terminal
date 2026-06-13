@@ -1,0 +1,207 @@
+.zotero-terminal-workspace {
+  box-sizing: border-box;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #17191d;
+}
+
+.zotero-terminal-workspace[hidden] {
+  display: none;
+}
+
+.zotero-terminal-workspace-header {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 42px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 8px 0 12px;
+  color: #e8eaf0;
+  background: #202329;
+  border-bottom: 1px solid #343841;
+  font: 12px system-ui, sans-serif;
+}
+
+.zotero-terminal-workspace-title-group,
+.zotero-terminal-workspace-actions {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 7px;
+}
+
+.zotero-terminal-workspace-icon {
+  width: 17px;
+  height: 17px;
+  filter: invert(1);
+  opacity: 0.85;
+}
+
+.zotero-terminal-workspace-title {
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.zotero-terminal-workspace-subtitle {
+  overflow: hidden;
+  color: #989faa;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.zotero-terminal-action {
+  min-width: 42px;
+  height: 26px;
+  padding: 0 8px;
+  color: #c9cdd5;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font: 11px system-ui, sans-serif;
+}
+
+.zotero-terminal-action:hover {
+  color: #fff;
+  background: #30343c;
+  border-color: #3b404a;
+}
+
+.zotero-terminal-close {
+  min-width: 28px;
+  padding: 0;
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.zotero-terminal-toolbar-container {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 74px;
+  align-items: center;
+  justify-content: center;
+  width: 74px;
+  height: 32px;
+  overflow: visible;
+}
+
+#zotero-terminal-toolbar-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 66px;
+  min-width: 66px;
+  max-width: 66px;
+  height: 28px;
+  margin: 0 8px 0 0;
+  padding: 0 9px;
+  color: inherit;
+  background: transparent;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  border-radius: 6px;
+  font-size: 12px;
+  font-family: system-ui, sans-serif;
+  white-space: nowrap;
+  cursor: default;
+  appearance: none;
+}
+
+.zotero-terminal-toolbar-button-icon {
+  width: 16px;
+  height: 16px;
+  opacity: 0.85;
+}
+
+#zotero-terminal-toolbar-button:hover {
+  background: color-mix(in srgb, currentColor 9%, transparent);
+}
+
+#zotero-terminal-toolbar-button.zotero-terminal-toolbar-button-active {
+  color: AccentColorText;
+  background: AccentColor;
+  border-color: AccentColor;
+}
+
+.zotero-terminal {
+  --zt-bg: #17191d;
+  --zt-panel: #202329;
+  --zt-border: #343841;
+  --zt-fg: #e8eaf0;
+  --zt-muted: #989faa;
+  --zt-accent: #7aa2f7;
+  --zt-green: #73daca;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+  color: var(--zt-fg);
+  background: var(--zt-bg);
+  border: 0;
+  border-radius: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", monospace;
+  font-size: 12px;
+}
+
+.zotero-terminal-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 30px;
+  padding: 0 10px;
+  color: var(--zt-muted);
+  background: var(--zt-panel);
+  border-bottom: 1px solid var(--zt-border);
+  font-size: 11px;
+}
+
+.zotero-terminal-indicator {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #e0af68;
+}
+
+.zotero-terminal-status[data-state="running"] .zotero-terminal-indicator {
+  background: var(--zt-green);
+  box-shadow: 0 0 0 2px rgb(115 218 202 / 15%);
+}
+
+.zotero-terminal-status[data-state="error"] .zotero-terminal-indicator {
+  background: #f7768e;
+}
+
+.zotero-terminal-status[data-state="stopped"] .zotero-terminal-indicator {
+  background: var(--zt-muted);
+}
+
+.zotero-terminal-viewport {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 10px;
+  overflow: auto;
+  background: transparent;
+}
+
+.zotero-terminal-viewport .terminal.xterm {
+  height: 100%;
+}
+
+@media (prefers-color-scheme: light) {
+  .zotero-terminal {
+    --zt-bg: #1c1e22;
+    --zt-panel: #24272d;
+    --zt-border: #3b404a;
+  }
+}

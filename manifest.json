@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Terminal",
+  "version": "0.5.1",
+  "description": "Open a persistent, document-aware terminal in Zotero 9 library and PDF tabs.",
+  "author": "Zotero Terminal contributors",
+  "icons": {
+    "48": "icons/terminal-20.svg",
+    "96": "icons/terminal-20.svg"
+  },
+  "applications": {
+    "zotero": {
+      "id": "zotero-terminal@lm.dev",
+      "update_url": "https://example.invalid/zotero-terminal/updates.json",
+      "strict_min_version": "9.0",
+      "strict_max_version": "10.*.*"
+    }
+  }
+}
